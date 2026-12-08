@@ -1,6 +1,6 @@
 # Piscina 42 · Fundación Telefónica
 
-Ejercicios que hice durante la Piscina de 42: un mes intensivo de Shell y C en el que se aprende a programar resolviendo proyectos y corrigiéndose entre compañeros, sin profesores ni clases.
+Ejercicios que hice durante la Piscina de 42: un mes intensivo de Shell y C en el que se aprende a programar resolviendo proyectos y corrigiéndose entre compañeros.
 
 ## Estructura
 
